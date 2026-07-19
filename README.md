@@ -1,0 +1,1 @@
+A new Bootstrap-based project that displays information about four favorite singers using JSON data. Includes a responsive HTML layout with an image section and a dynamically-populated table generated from singer data in JavaScript.
